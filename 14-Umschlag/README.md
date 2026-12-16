@@ -4,7 +4,7 @@ Marc-Michel Münch
 
 ## Buchtitel
 
-Hallo | Traumwelt
+Hallo Traumwelt
 
 ## Untertitel
 
