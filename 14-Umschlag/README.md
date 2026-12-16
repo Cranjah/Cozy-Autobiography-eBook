@@ -1,16 +1,4 @@
-# Umschlag und Titelei
-
-Diese Datei enthält alle Texte außerhalb der Kapitel: Umschlag, Titelseite, „Über dieses Buch“, Motto und Rückseite.\
-Jede Angabe steht unter einer Überschrift mit zwei Rauten (## …). Bitte nur den Text darunter ändern, nicht die Überschriften selbst.\
-Alles oberhalb der ersten ##-Überschrift (also diese Erklärung) wird nicht gedruckt.
-
-Regeln:
-- Ein senkrechter Strich mit Leerzeichen ( | ) erzeugt einen Zeilenumbruch auf dem Umschlag. Auf der Titelseite und im Inhalt wird er zu einem normalen Leerzeichen.
-- Eine Leerzeile beginnt einen neuen Absatz. Ein einfacher Zeilenumbruch bleibt als Zeilenumbruch im selben Absatz erhalten.
-- `*kursiv*` und `**fett**` funktionieren wie in den Kapiteln.
-- Zitate (Motto, Zitat auf der Rückseite) ohne Anführungszeichen schreiben – die farbigen „ und “ werden automatisch gesetzt.
-
-## Autor
+# Autor
 
 Marc-Michel Münch
 
